@@ -309,9 +309,9 @@
       "src": "./characters/lillynx/parts/eye_R_sclera.png",
       "bounds": {
         "x": 380.5,
-        "y": 205.7,
+        "y": 203.2,
         "w": 22,
-        "h": 11
+        "h": 16.0
       },
       "visible": true,
       "opacity": 1,
@@ -331,9 +331,9 @@
       "src": "./characters/lillynx/parts/eye_L_sclera.png",
       "bounds": {
         "x": 426.5,
-        "y": 205.7,
+        "y": 203.2,
         "w": 22,
-        "h": 11
+        "h": 16.0
       },
       "visible": true,
       "opacity": 1,
@@ -345,17 +345,17 @@
       "group": "face",
       "zIndex": 12,
       "pivot": [
-        391.5,
+        389.5,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_R_sclera_sad.png",
       "bounds": {
-        "x": 380.5,
-        "y": 205.7,
+        "x": 378.5,
+        "y": 203.2,
         "w": 22,
-        "h": 11
+        "h": 16.0
       },
       "visible": false,
       "opacity": 1,
@@ -367,17 +367,17 @@
       "group": "face",
       "zIndex": 13,
       "pivot": [
-        437.5,
+        439.5,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_L_sclera_sad.png",
       "bounds": {
-        "x": 426.5,
-        "y": 205.7,
+        "x": 428.5,
+        "y": 203.2,
         "w": 22,
-        "h": 11
+        "h": 16.0
       },
       "visible": false,
       "opacity": 1,
@@ -389,17 +389,17 @@
       "group": "face",
       "zIndex": 12,
       "pivot": [
-        391.5,
+        389.5,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_R_sclera_surprised.png",
       "bounds": {
-        "x": 380.5,
-        "y": 205.7,
+        "x": 378.5,
+        "y": 203.2,
         "w": 22,
-        "h": 11
+        "h": 16.0
       },
       "visible": false,
       "opacity": 1,
@@ -411,17 +411,17 @@
       "group": "face",
       "zIndex": 13,
       "pivot": [
-        437.5,
+        439.5,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_L_sclera_surprised.png",
       "bounds": {
-        "x": 426.5,
-        "y": 205.7,
+        "x": 428.5,
+        "y": 203.2,
         "w": 22,
-        "h": 11
+        "h": 16.0
       },
       "visible": false,
       "opacity": 1,
@@ -1329,6 +1329,28 @@
       "role": "mouth_cavity"
     },
     {
+      "id": "mouth_smile_wide_open_laugh",
+      "name": "Senyum Lebar Terbuka (Laugh)",
+      "group": "face",
+      "zIndex": 28.5,
+      "pivot": [
+        414,
+        246
+      ],
+      "meshCols": 14,
+      "meshRows": 10,
+      "src": "./characters/lillynx/parts/mouth_smile_wide_open.png",
+      "bounds": {
+        "x": 395.0,
+        "y": 229.66,
+        "w": 38,
+        "h": 32.68
+      },
+      "visible": false,
+      "opacity": 1,
+      "role": "mouth_cavity"
+    },
+    {
       "id": "mouth_smile_wide_closed",
       "name": "Senyum Lebar Tertutup",
       "group": "face",
@@ -1477,6 +1499,94 @@
         "y": 190.82,
         "w": 42.3,
         "h": 36.35
+      },
+      "visible": false,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_R_iris_sad",
+      "name": "Pupil Kanan sad",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        391.0,
+        212
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/lillynx/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 383.54,
+        "y": 204.07,
+        "w": 14.03,
+        "h": 14.96
+      },
+      "visible": false,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_L_iris_sad",
+      "name": "Pupil Kiri sad",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        438.0,
+        212
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/lillynx/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 431.44,
+        "y": 204.07,
+        "w": 14.03,
+        "h": 14.96
+      },
+      "visible": false,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_R_iris_surprised",
+      "name": "Pupil Kanan surprised",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        391.0,
+        212
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/lillynx/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 383.54,
+        "y": 204.07,
+        "w": 14.03,
+        "h": 14.96
+      },
+      "visible": false,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_L_iris_surprised",
+      "name": "Pupil Kiri surprised",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        438.0,
+        212
+      ],
+      "meshCols": 12,
+      "meshRows": 10,
+      "src": "./characters/lillynx/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 431.44,
+        "y": 204.07,
+        "w": 14.03,
+        "h": 14.96
       },
       "visible": false,
       "opacity": 1,

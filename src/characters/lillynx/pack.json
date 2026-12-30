@@ -125,6 +125,7 @@
         "mouth_smile_open": false,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -156,7 +157,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": false,
-        "blush_L": false
+        "blush_L": false,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -205,6 +210,7 @@
         "mouth_smile_open": true,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -236,7 +242,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -285,6 +295,7 @@
         "mouth_smile_open": false,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -316,7 +327,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": false,
-        "blush_L": false
+        "blush_L": false,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -365,6 +380,7 @@
         "mouth_smile_open": true,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -396,7 +412,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -445,6 +465,7 @@
         "mouth_smile_open": false,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -476,7 +497,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": false,
-        "blush_L": false
+        "blush_L": false,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -525,6 +550,7 @@
         "mouth_smile_open": false,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -556,7 +582,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -605,6 +635,7 @@
         "mouth_smile_open": false,
         "mouth_surprised": true,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -636,7 +667,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -685,6 +720,7 @@
         "mouth_smile_open": false,
         "mouth_surprised": false,
         "mouth_smile_wide_open": true,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -716,7 +752,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": false,
-        "blush_L": false
+        "blush_L": false,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -749,6 +789,7 @@
         "mouth_smile_open": true,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -780,7 +821,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -813,14 +858,15 @@
         "mouth_smile_open": false,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": false,
         "eye_L_sclera": false,
         "eye_R_sclera_sad": true,
         "eye_L_sclera_sad": true,
         "eye_R_sclera_surprised": false,
         "eye_L_sclera_surprised": false,
-        "eye_R_iris": true,
-        "eye_L_iris": true,
+        "eye_R_iris": false,
+        "eye_L_iris": false,
         "eye_R_lashes_upper": false,
         "eye_L_lashes_upper": false,
         "eye_R_closed": true,
@@ -844,7 +890,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": false,
-        "blush_L": false
+        "blush_L": false,
+        "eye_R_iris_sad": true,
+        "eye_L_iris_sad": true,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -877,6 +927,7 @@
         "mouth_smile_open": false,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -908,7 +959,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": false,
-        "blush_L": false
+        "blush_L": false,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -942,14 +997,15 @@
         "mouth_smile_open": false,
         "mouth_surprised": true,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": false,
         "eye_L_sclera": false,
         "eye_R_sclera_sad": false,
         "eye_L_sclera_sad": false,
         "eye_R_sclera_surprised": true,
         "eye_L_sclera_surprised": true,
-        "eye_R_iris": true,
-        "eye_L_iris": true,
+        "eye_R_iris": false,
+        "eye_L_iris": false,
         "eye_R_lashes_upper": false,
         "eye_L_lashes_upper": false,
         "eye_R_closed": true,
@@ -973,7 +1029,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": true,
+        "eye_L_iris_surprised": true
       }
     },
     {
@@ -1006,6 +1066,7 @@
         "mouth_smile_open": true,
         "mouth_surprised": false,
         "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": false,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -1037,7 +1098,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     },
     {
@@ -1069,7 +1134,8 @@
         "mouth_o": false,
         "mouth_smile_open": false,
         "mouth_surprised": false,
-        "mouth_smile_wide_open": true,
+        "mouth_smile_wide_open": false,
+        "mouth_smile_wide_open_laugh": true,
         "eye_R_sclera": true,
         "eye_L_sclera": true,
         "eye_R_sclera_sad": false,
@@ -1101,7 +1167,11 @@
         "brow_R_senang": false,
         "brow_L_senang": false,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_iris_sad": false,
+        "eye_L_iris_sad": false,
+        "eye_R_iris_surprised": false,
+        "eye_L_iris_surprised": false
       }
     }
   ]
