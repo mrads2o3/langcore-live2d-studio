@@ -118,7 +118,15 @@
         "brow_R_happy": true,
         "brow_L_happy": true,
         "blush_R": true,
-        "blush_L": true
+        "blush_L": true,
+        "eye_R_sclera": true,
+        "eye_L_sclera": true,
+        "eye_R_iris": true,
+        "eye_L_iris": true,
+        "eye_R_lashes_upper": true,
+        "eye_L_lashes_upper": true,
+        "eye_R_closed": false,
+        "eye_L_closed": false
       }
     },
     {
@@ -131,8 +139,8 @@
       "partVisibility": {
         "eye_R_sclera": false,
         "eye_L_sclera": false,
-        "eye_R_iris": false,
-        "eye_L_iris": false,
+        "eye_R_iris": true,
+        "eye_L_iris": true,
         "eye_R_lashes_upper": false,
         "eye_L_lashes_upper": false,
         "eye_R_closed": false,
@@ -196,7 +204,23 @@
         "blush_R": false,
         "blush_L": false,
         "brow_R_angry": true,
-        "brow_L_angry": true
+        "brow_L_angry": true,
+        "eye_R_sclera": true,
+        "eye_L_sclera": true,
+        "eye_R_iris": true,
+        "eye_L_iris": true,
+        "eye_R_lashes_upper": true,
+        "eye_L_lashes_upper": true,
+        "eye_R_closed": false,
+        "eye_L_closed": false,
+        "eye_R_closed_happy": false,
+        "eye_L_closed_happy": false,
+        "eye_R_sad": false,
+        "eye_L_sad": false,
+        "eye_R_surprised": false,
+        "eye_L_surprised": false,
+        "eye_R_closed_happy2": false,
+        "eye_L_closed_happy2": false
       }
     },
     {
@@ -209,8 +233,8 @@
       "partVisibility": {
         "eye_R_sclera": false,
         "eye_L_sclera": false,
-        "eye_R_iris": false,
-        "eye_L_iris": false,
+        "eye_R_iris": true,
+        "eye_L_iris": true,
         "eye_R_lashes_upper": false,
         "eye_L_lashes_upper": false,
         "eye_R_closed": false,
@@ -268,7 +292,19 @@
         "eye_L_surprised": false,
         "blush_R": true,
         "blush_L": true,
-        "mouth_smile_closed": true
+        "mouth_smile_closed": true,
+        "eye_R_sclera": true,
+        "eye_L_sclera": true,
+        "eye_R_iris": true,
+        "eye_L_iris": true,
+        "eye_R_lashes_upper": true,
+        "eye_L_lashes_upper": true,
+        "eye_R_closed": false,
+        "eye_L_closed": false,
+        "eye_R_closed_happy": false,
+        "eye_L_closed_happy": false,
+        "eye_R_closed_happy2": false,
+        "eye_L_closed_happy2": false
       }
     },
     {
