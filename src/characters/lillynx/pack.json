@@ -25,7 +25,7 @@
     "frontHairUnified": false,
     "hairPhysics": {
       "damping": 0.92,
-      "impulse": 1.02
+      "impulse": 1.08
     },
     "eyeGaze": {
       "irisX": 3.8,
