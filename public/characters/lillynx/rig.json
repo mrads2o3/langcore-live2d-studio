@@ -311,7 +311,7 @@
         "x": 380.5,
         "y": 203.2,
         "w": 23.25,
-        "h": 16.0
+        "h": 16
       },
       "visible": true,
       "opacity": 1,
@@ -333,7 +333,7 @@
         "x": 425.25,
         "y": 203.2,
         "w": 23.25,
-        "h": 16.0
+        "h": 16
       },
       "visible": true,
       "opacity": 1,
@@ -355,7 +355,7 @@
         "x": 377.25,
         "y": 203.2,
         "w": 22,
-        "h": 16.0
+        "h": 16
       },
       "visible": false,
       "opacity": 1,
@@ -377,7 +377,7 @@
         "x": 429.75,
         "y": 203.2,
         "w": 22,
-        "h": 16.0
+        "h": 16
       },
       "visible": false,
       "opacity": 1,
@@ -399,7 +399,7 @@
         "x": 377.25,
         "y": 203.2,
         "w": 22,
-        "h": 16.0
+        "h": 16
       },
       "visible": false,
       "opacity": 1,
@@ -421,7 +421,7 @@
         "x": 429.75,
         "y": 203.2,
         "w": 22,
-        "h": 16.0
+        "h": 16
       },
       "visible": false,
       "opacity": 1,
@@ -1620,7 +1620,7 @@
   },
   "head9Axis": {
     "version": 1,
-    "parallaxScale": 0.85,
+    "parallaxScale": 0.95,
     "parts": {
       "hair_bangs": {
         "left": {
