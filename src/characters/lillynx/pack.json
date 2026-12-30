@@ -12,7 +12,34 @@
     ],
     "badgeStyle": "portrait"
   },
-  "render": {},
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.13,
+      "offsetY": 5.8,
+      "soft": 2.3
+    },
+    "collarTop": 0.2,
+    "lashBend": true,
+    "smileBend": true,
+    "mouthLine": true,
+    "frontHairUnified": true,
+    "hairPhysics": {
+      "damping": 0.92,
+      "impulse": 1.02
+    },
+    "eyeGaze": {
+      "irisX": 3.8,
+      "irisUpY": 1.8,
+      "irisDownY": 2,
+      "pupilX": 4,
+      "pupilUpY": 1.9,
+      "pupilDownY": 2.1,
+      "highlightMainX": 4.2,
+      "highlightMainY": 2.1,
+      "highlightSubX": 3.2,
+      "highlightSubY": 1.6
+    }
+  },
   "license": "All Rights Reserved",
   "i18n": {
     "zh-CN": {
