@@ -55,6 +55,27 @@
       "tagline": "Original VTuber character · 61 rigged parts",
       "featureHint": "Original character rig with head turning, expressions and lip-sync animation.",
       "keywords": "Lillynx VTuber anime original character"
+    },
+    "zh-TW": {
+      "name": "Lillynx",
+      "studioTitle": "Lillynx Studio",
+      "tagline": "原創 VTuber 角色 · 61 個綁定部件",
+      "featureHint": "原創角色模型，支援頭部轉向、表情與口型動畫。",
+      "keywords": "Lillynx VTuber anime original character"
+    },
+    "ja": {
+      "name": "Lillynx",
+      "studioTitle": "Lillynx Studio",
+      "tagline": "オリジナルVTuberキャラクター・リグ済みパーツ61点",
+      "featureHint": "頭部の向き、表情、リップシンクに対応したオリジナルキャラクターリグ。",
+      "keywords": "Lillynx VTuber anime original character"
+    },
+    "ko": {
+      "name": "Lillynx",
+      "studioTitle": "Lillynx Studio",
+      "tagline": "오리지널 VTuber 캐릭터 · 리깅 파츠 61개",
+      "featureHint": "머리 회전, 표정 및 립싱크 애니메이션을 지원하는 오리지널 캐릭터 리그.",
+      "keywords": "Lillynx VTuber anime original character"
     }
   }
 }
