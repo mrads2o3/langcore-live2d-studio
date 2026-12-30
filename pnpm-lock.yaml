@@ -172,6 +172,9 @@ importers:
       banana-live2d-player:
         specifier: 0.18.0
         version: 0.18.0
+      corepack:
+        specifier: ^0.37.0
+        version: 0.37.0
       lucide-react:
         specifier: ^0.577.0
         version: 0.577.0(react@19.3.1)
@@ -832,6 +835,11 @@ packages:
 
   convert-source-map@2.0.0:
     resolution: {integrity: sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg==}
+
+  corepack@0.37.0:
+    resolution: {integrity: sha512-UUwGVbTx7z3torUdJiXulXyhbU5T1KCpXamE5ol0COoO17+brpf26jy5ehZvG0Lo4tj2KRI1/c7oQkhYGWrTiw==}
+    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+    hasBin: true
 
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
@@ -1834,6 +1842,8 @@ snapshots:
     optional: true
 
   convert-source-map@2.0.0: {}
+
+  corepack@0.37.0: {}
 
   csstype@3.2.4: {}
 
