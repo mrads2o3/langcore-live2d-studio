@@ -301,17 +301,17 @@
       "group": "face",
       "zIndex": 12,
       "pivot": [
-        390,
-        209
+        391.5,
+        211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_R_sclera.png",
       "bounds": {
-        "x": 376.82,
-        "y": 199.6,
-        "w": 26.35,
-        "h": 18.8
+        "x": 380.5,
+        "y": 205.7,
+        "w": 22,
+        "h": 11
       },
       "visible": true,
       "opacity": 1,
@@ -323,17 +323,17 @@
       "group": "face",
       "zIndex": 13,
       "pivot": [
-        439,
-        209
+        437.5,
+        211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_L_sclera.png",
       "bounds": {
-        "x": 425.82,
-        "y": 199.57,
-        "w": 26.35,
-        "h": 18.85
+        "x": 426.5,
+        "y": 205.7,
+        "w": 22,
+        "h": 11
       },
       "visible": true,
       "opacity": 1,
@@ -345,17 +345,17 @@
       "group": "face",
       "zIndex": 12,
       "pivot": [
-        390,
-        209
+        391.5,
+        211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_R_sclera_sad.png",
       "bounds": {
-        "x": 376.82,
-        "y": 199.6,
-        "w": 26.35,
-        "h": 18.8
+        "x": 380.5,
+        "y": 205.7,
+        "w": 22,
+        "h": 11
       },
       "visible": false,
       "opacity": 1,
@@ -367,17 +367,17 @@
       "group": "face",
       "zIndex": 13,
       "pivot": [
-        439,
-        209
+        437.5,
+        211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_L_sclera_sad.png",
       "bounds": {
-        "x": 425.82,
-        "y": 199.57,
-        "w": 26.35,
-        "h": 18.85
+        "x": 426.5,
+        "y": 205.7,
+        "w": 22,
+        "h": 11
       },
       "visible": false,
       "opacity": 1,
@@ -389,17 +389,17 @@
       "group": "face",
       "zIndex": 12,
       "pivot": [
-        390,
-        209
+        391.5,
+        211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_R_sclera_surprised.png",
       "bounds": {
-        "x": 376.82,
-        "y": 199.6,
-        "w": 26.35,
-        "h": 18.8
+        "x": 380.5,
+        "y": 205.7,
+        "w": 22,
+        "h": 11
       },
       "visible": false,
       "opacity": 1,
@@ -411,17 +411,17 @@
       "group": "face",
       "zIndex": 13,
       "pivot": [
-        439,
-        209
+        437.5,
+        211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_L_sclera_surprised.png",
       "bounds": {
-        "x": 425.82,
-        "y": 199.57,
-        "w": 26.35,
-        "h": 18.85
+        "x": 426.5,
+        "y": 205.7,
+        "w": 22,
+        "h": 11
       },
       "visible": false,
       "opacity": 1,
