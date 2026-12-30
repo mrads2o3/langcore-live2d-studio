@@ -387,7 +387,7 @@
       "id": "eye_R_lashes_upper",
       "name": "Lubang Mata + Bulu Mata Kanan",
       "group": "face",
-      "zIndex": 16,
+      "zIndex": 35,
       "pivot": [
         390,
         209
@@ -409,7 +409,7 @@
       "id": "eye_L_lashes_upper",
       "name": "Lubang Mata + Bulu Mata Kiri",
       "group": "face",
-      "zIndex": 17,
+      "zIndex": 35,
       "pivot": [
         439,
         209
@@ -645,7 +645,7 @@
       "id": "brow_R",
       "name": "Alis Kanan",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 34,
       "pivot": [
         390,
         192
@@ -688,7 +688,7 @@
       "id": "brow_L",
       "name": "Alis Kiri",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 34,
       "pivot": [
         439,
         192
@@ -952,7 +952,7 @@
       "id": "brow_R_happy",
       "name": "Alis Kanan Senyum",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 34,
       "pivot": [
         390,
         192
@@ -974,7 +974,7 @@
       "id": "brow_L_happy",
       "name": "Alis Kiri Senyum",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 34,
       "pivot": [
         439,
         192
@@ -1038,7 +1038,7 @@
       "id": "brow_R_sad",
       "name": "Alis Kanan Sedih",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 34,
       "pivot": [
         390,
         192
@@ -1060,7 +1060,7 @@
       "id": "brow_L_sad",
       "name": "Alis Kiri Sedih",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 34,
       "pivot": [
         439,
         192
@@ -1082,7 +1082,7 @@
       "id": "brow_R_angry",
       "name": "Alis Kanan Marah",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 34,
       "pivot": [
         390,
         192
@@ -1104,7 +1104,7 @@
       "id": "brow_L_angry",
       "name": "Alis Kiri Marah",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 34,
       "pivot": [
         439,
         192
@@ -1126,7 +1126,7 @@
       "id": "brow_R_senang",
       "name": "Alis Kanan Senang Baru",
       "group": "face",
-      "zIndex": 26,
+      "zIndex": 34,
       "pivot": [
         390,
         192
@@ -1148,7 +1148,7 @@
       "id": "brow_L_senang",
       "name": "Alis Kiri Senang Baru",
       "group": "face",
-      "zIndex": 27,
+      "zIndex": 34,
       "pivot": [
         439,
         192
