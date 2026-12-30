@@ -115,6 +115,7 @@
       "partVisibility": {
         "mouth_closed": true,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": true,
@@ -200,6 +201,7 @@
       "partVisibility": {
         "mouth_closed": false,
         "mouth_smile_closed": true,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,
@@ -285,6 +287,7 @@
       "partVisibility": {
         "mouth_closed": true,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": true,
@@ -370,6 +373,7 @@
       "partVisibility": {
         "mouth_closed": false,
         "mouth_smile_closed": true,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,
@@ -455,6 +459,7 @@
       "partVisibility": {
         "mouth_closed": true,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,
@@ -540,6 +545,7 @@
       "partVisibility": {
         "mouth_closed": true,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,
@@ -625,6 +631,7 @@
       "partVisibility": {
         "mouth_closed": true,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,
@@ -710,6 +717,7 @@
       "partVisibility": {
         "mouth_closed": false,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": true,
         "mouth_a": false,
@@ -779,6 +787,7 @@
       "partVisibility": {
         "mouth_closed": false,
         "mouth_smile_closed": true,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,
@@ -848,6 +857,7 @@
       "partVisibility": {
         "mouth_closed": false,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": true,
         "mouth_smile_wide_closed": false,
         "mouth_a": true,
@@ -917,6 +927,7 @@
       "partVisibility": {
         "mouth_closed": true,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": true,
@@ -987,6 +998,7 @@
       "partVisibility": {
         "mouth_closed": true,
         "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,
@@ -1056,6 +1068,7 @@
       "partVisibility": {
         "mouth_closed": false,
         "mouth_smile_closed": true,
+        "mouth_smile_closed_laugh": false,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,
@@ -1124,7 +1137,8 @@
       },
       "partVisibility": {
         "mouth_closed": false,
-        "mouth_smile_closed": true,
+        "mouth_smile_closed": false,
+        "mouth_smile_closed_laugh": true,
         "mouth_sad": false,
         "mouth_smile_wide_closed": false,
         "mouth_a": false,

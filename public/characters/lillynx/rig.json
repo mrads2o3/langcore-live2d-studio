@@ -301,7 +301,7 @@
       "group": "face",
       "zIndex": 12,
       "pivot": [
-        391.5,
+        392.125,
         211.2
       ],
       "meshCols": 16,
@@ -310,7 +310,7 @@
       "bounds": {
         "x": 380.5,
         "y": 203.2,
-        "w": 22,
+        "w": 23.25,
         "h": 16.0
       },
       "visible": true,
@@ -323,16 +323,16 @@
       "group": "face",
       "zIndex": 13,
       "pivot": [
-        437.5,
+        436.875,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_L_sclera.png",
       "bounds": {
-        "x": 426.5,
+        "x": 425.25,
         "y": 203.2,
-        "w": 22,
+        "w": 23.25,
         "h": 16.0
       },
       "visible": true,
@@ -345,14 +345,14 @@
       "group": "face",
       "zIndex": 12,
       "pivot": [
-        389.5,
+        388.25,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_R_sclera_sad.png",
       "bounds": {
-        "x": 378.5,
+        "x": 377.25,
         "y": 203.2,
         "w": 22,
         "h": 16.0
@@ -367,14 +367,14 @@
       "group": "face",
       "zIndex": 13,
       "pivot": [
-        439.5,
+        440.75,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_L_sclera_sad.png",
       "bounds": {
-        "x": 428.5,
+        "x": 429.75,
         "y": 203.2,
         "w": 22,
         "h": 16.0
@@ -389,14 +389,14 @@
       "group": "face",
       "zIndex": 12,
       "pivot": [
-        389.5,
+        388.25,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_R_sclera_surprised.png",
       "bounds": {
-        "x": 378.5,
+        "x": 377.25,
         "y": 203.2,
         "w": 22,
         "h": 16.0
@@ -411,14 +411,14 @@
       "group": "face",
       "zIndex": 13,
       "pivot": [
-        439.5,
+        440.75,
         211.2
       ],
       "meshCols": 16,
       "meshRows": 12,
       "src": "./characters/lillynx/parts/eye_L_sclera_surprised.png",
       "bounds": {
-        "x": 428.5,
+        "x": 429.75,
         "y": 203.2,
         "w": 22,
         "h": 16.0
@@ -440,10 +440,10 @@
       "meshRows": 10,
       "src": "./characters/lillynx/parts/eye_R_iris.png",
       "bounds": {
-        "x": 385.54,
-        "y": 204.07,
-        "w": 14.03,
-        "h": 14.96
+        "x": 386.382,
+        "y": 204.967,
+        "w": 12.346,
+        "h": 13.165
       },
       "visible": true,
       "opacity": 1,
@@ -462,10 +462,10 @@
       "meshRows": 10,
       "src": "./characters/lillynx/parts/eye_L_iris.png",
       "bounds": {
-        "x": 429.44,
-        "y": 204.07,
-        "w": 14.03,
-        "h": 14.96
+        "x": 430.282,
+        "y": 204.967,
+        "w": 12.346,
+        "h": 13.165
       },
       "visible": true,
       "opacity": 1,
@@ -818,6 +818,28 @@
         "y": 237.16,
         "w": 34.1,
         "h": 21.69
+      },
+      "visible": false,
+      "opacity": 1,
+      "role": "mouth_closed"
+    },
+    {
+      "id": "mouth_smile_closed_laugh",
+      "name": "Mulut Senyum Tertutup (Laugh)",
+      "group": "face",
+      "zIndex": 27,
+      "pivot": [
+        414,
+        248
+      ],
+      "meshCols": 14,
+      "meshRows": 10,
+      "src": "./characters/lillynx/parts/mouth_smile_closed.png",
+      "bounds": {
+        "x": 398.655,
+        "y": 238.244,
+        "w": 30.69,
+        "h": 19.521
       },
       "visible": false,
       "opacity": 1,
@@ -1319,10 +1341,10 @@
       "meshRows": 10,
       "src": "./characters/lillynx/parts/mouth_smile_wide_open.png",
       "bounds": {
-        "x": 393,
-        "y": 227.94,
-        "w": 42,
-        "h": 36.12
+        "x": 395.52,
+        "y": 230.107,
+        "w": 36.96,
+        "h": 31.786
       },
       "visible": false,
       "opacity": 1,
@@ -1341,10 +1363,10 @@
       "meshRows": 10,
       "src": "./characters/lillynx/parts/mouth_smile_wide_open.png",
       "bounds": {
-        "x": 395.0,
-        "y": 229.66,
-        "w": 38,
-        "h": 32.68
+        "x": 396.9,
+        "y": 231.294,
+        "w": 34.2,
+        "h": 29.412
       },
       "visible": false,
       "opacity": 1,
@@ -1363,10 +1385,10 @@
       "meshRows": 10,
       "src": "./characters/lillynx/parts/mouth_smile_wide_closed.png",
       "bounds": {
-        "x": 393,
-        "y": 231.42,
-        "w": 42,
-        "h": 29.16
+        "x": 395.52,
+        "y": 233.17,
+        "w": 36.96,
+        "h": 25.661
       },
       "visible": false,
       "opacity": 1,
@@ -1510,17 +1532,17 @@
       "group": "face",
       "zIndex": 14,
       "pivot": [
-        391.0,
+        389.75,
         212
       ],
       "meshCols": 12,
       "meshRows": 10,
       "src": "./characters/lillynx/parts/eye_R_iris.png",
       "bounds": {
-        "x": 383.54,
-        "y": 204.07,
-        "w": 14.03,
-        "h": 14.96
+        "x": 383.957,
+        "y": 205.847,
+        "w": 10.696,
+        "h": 11.405
       },
       "visible": false,
       "opacity": 1,
@@ -1532,17 +1554,17 @@
       "group": "face",
       "zIndex": 15,
       "pivot": [
-        438.0,
+        439.25,
         212
       ],
       "meshCols": 12,
       "meshRows": 10,
       "src": "./characters/lillynx/parts/eye_L_iris.png",
       "bounds": {
-        "x": 431.44,
-        "y": 204.07,
-        "w": 14.03,
-        "h": 14.96
+        "x": 434.357,
+        "y": 205.847,
+        "w": 10.696,
+        "h": 11.405
       },
       "visible": false,
       "opacity": 1,
@@ -1554,17 +1576,17 @@
       "group": "face",
       "zIndex": 14,
       "pivot": [
-        391.0,
+        389.75,
         212
       ],
       "meshCols": 12,
       "meshRows": 10,
       "src": "./characters/lillynx/parts/eye_R_iris.png",
       "bounds": {
-        "x": 383.54,
-        "y": 204.07,
-        "w": 14.03,
-        "h": 14.96
+        "x": 383.883,
+        "y": 205.768,
+        "w": 10.844,
+        "h": 11.563
       },
       "visible": false,
       "opacity": 1,
@@ -1576,17 +1598,17 @@
       "group": "face",
       "zIndex": 15,
       "pivot": [
-        438.0,
+        439.25,
         212
       ],
       "meshCols": 12,
       "meshRows": 10,
       "src": "./characters/lillynx/parts/eye_L_iris.png",
       "bounds": {
-        "x": 431.44,
-        "y": 204.07,
-        "w": 14.03,
-        "h": 14.96
+        "x": 434.283,
+        "y": 205.768,
+        "w": 10.844,
+        "h": 11.563
       },
       "visible": false,
       "opacity": 1,
