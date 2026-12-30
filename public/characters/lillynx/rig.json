@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "Lillynx Reset Enhance (wajah terakit dari part Queen 19 Des 2026 malam: muka polos, kuping R/L, hidung, putih mata+pupil baru digeser ke tengah wajah + turun (lihat ke depan)+lubang mata R/L, alis R/L, mulut diam + A/I/U/E/O; rambut samping pisah R/L; mata kedip/makeup masih kosong; faceTurn + efek dada 0.95); mulut I dikecilkan; mulut diam dikecilkan; mulut A dikecilkan; mulut I dikecilkan lagi; mulut U dikecilkan; mulut E dikecilkan selebar I; mulut O dikecilkan; mulut senyum terbuka dikecilkan selebar E/I; mulut senyum tertutup dikecilkan selebar senyum terbuka; mata dikecilkan 0.85 beserta bagian mata lain; neck shadow bawah dagu (makeup tidak dipakai, sudah kawaii); grid nengok head9Axis + pengisi jidat (v0.13.48); kedip diperlambat anti-glitch (v0.13.49); transisi ekspresi smooth crossfade 0,35 dtk anti-glitch (v0.13.50); anti glitch tutup-buka-tutup mata senang (v0.13.51); v0.13.52 clone anti-loncat Queen 28 Des 2026: amplitudo kiri-kanan badan/kepala dikurangi jauh, tangan/lengan tanpa swing kiri-kanan hanya ikut napas, transisi ekspresi interpolasi mulus (drive scenario), part/desain/pupil identik v0.13.51",
-  "version": "0.13.57",
+  "version": "0.13.58",
   "canvasWidth": 832,
   "canvasHeight": 1248,
   "headPivot": [
@@ -1555,8 +1555,8 @@
       "overBangs": false
     },
     {
-      "id": "hair_forehead_fill_L",
-      "name": "Pengisi Jidat Kiri",
+      "id": "hair_forehead_fill_R",
+      "name": "Pengisi Jidat Kanan",
       "group": "hair",
       "zIndex": 30,
       "pivot": [
@@ -1565,9 +1565,9 @@
       ],
       "meshCols": 12,
       "meshRows": 16,
-      "src": "./characters/lillynx/parts/hair_forehead_fill_L.png",
+      "src": "./characters/lillynx/parts/hair_forehead_fill_R.png",
       "bounds": {
-        "x": 430,
+        "x": 334,
         "y": 106,
         "w": 64,
         "h": 112
@@ -1904,21 +1904,21 @@
           ]
         }
       },
-      "hair_forehead_fill_L": {
+      "hair_forehead_fill_R": {
         "left": {
           "dx": [
-            -12,
-            -9,
-            -5,
-            -1,
-            -9,
-            -6.75,
-            -3.75,
-            -0.75,
-            -4.2,
-            -3.15,
-            -1.75,
-            -0.35,
+            -10,
+            -7,
+            -3,
+            0,
+            -7.5,
+            -5.25,
+            -2.25,
+            0,
+            -3.5,
+            -2.45,
+            -1.05,
+            0,
             0,
             0,
             0,
@@ -1927,8 +1927,8 @@
           "dy": [
             0,
             0,
-            1,
-            2,
+            0,
+            0,
             0,
             0,
             0,
@@ -1945,26 +1945,26 @@
         },
         "right": {
           "dx": [
-            0,
-            3,
-            7,
-            10,
-            0,
-            2.25,
-            5.25,
-            7.5,
-            0,
-            1.05,
-            2.45,
-            3.5,
+            1,
+            5,
+            9,
+            12,
+            0.75,
+            3.75,
+            6.75,
+            9,
+            0.35,
+            1.75,
+            3.15,
+            4.2,
             0,
             0,
             0,
             0
           ],
           "dy": [
-            0,
-            0,
+            2,
+            1,
             0,
             0,
             0,
