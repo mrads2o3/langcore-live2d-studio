@@ -340,6 +340,94 @@
       "overBangs": false
     },
     {
+      "id": "eye_R_sclera_sad",
+      "name": "Putih Mata Kanan Sedih",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        390,
+        209
+      ],
+      "meshCols": 16,
+      "meshRows": 12,
+      "src": "./characters/lillynx/parts/eye_R_sclera_sad.png",
+      "bounds": {
+        "x": 376.82,
+        "y": 199.6,
+        "w": 26.35,
+        "h": 18.8
+      },
+      "visible": false,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_L_sclera_sad",
+      "name": "Putih Mata Kiri Sedih",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        439,
+        209
+      ],
+      "meshCols": 16,
+      "meshRows": 12,
+      "src": "./characters/lillynx/parts/eye_L_sclera_sad.png",
+      "bounds": {
+        "x": 425.82,
+        "y": 199.57,
+        "w": 26.35,
+        "h": 18.85
+      },
+      "visible": false,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_R_sclera_surprised",
+      "name": "Putih Mata Kanan Kaget",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        390,
+        209
+      ],
+      "meshCols": 16,
+      "meshRows": 12,
+      "src": "./characters/lillynx/parts/eye_R_sclera_surprised.png",
+      "bounds": {
+        "x": 376.82,
+        "y": 199.6,
+        "w": 26.35,
+        "h": 18.8
+      },
+      "visible": false,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_L_sclera_surprised",
+      "name": "Putih Mata Kiri Kaget",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        439,
+        209
+      ],
+      "meshCols": 16,
+      "meshRows": 12,
+      "src": "./characters/lillynx/parts/eye_L_sclera_surprised.png",
+      "bounds": {
+        "x": 425.82,
+        "y": 199.57,
+        "w": 26.35,
+        "h": 18.85
+      },
+      "visible": false,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
       "id": "eye_R_iris",
       "name": "Pupil Kanan",
       "group": "face",
