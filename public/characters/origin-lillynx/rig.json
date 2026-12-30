@@ -1,0 +1,1863 @@
+{
+ "schema": 2,
+ "modelName": "Lillynx Reset Enhance (wajah terakit dari part Queen 19 Des 2026 malam: muka polos, kuping R/L, hidung, putih mata+pupil baru digeser ke tengah wajah + turun (lihat ke depan)+lubang mata R/L, alis R/L, mulut diam + A/I/U/E/O; rambut samping pisah R/L; mata kedip/makeup masih kosong; faceTurn + efek dada 0.95); mulut I dikecilkan; mulut diam dikecilkan; mulut A dikecilkan; mulut I dikecilkan lagi; mulut U dikecilkan; mulut E dikecilkan selebar I; mulut O dikecilkan; mulut senyum terbuka dikecilkan selebar E/I; mulut senyum tertutup dikecilkan selebar senyum terbuka; mata dikecilkan 0.85 beserta bagian mata lain; neck shadow bawah dagu (makeup tidak dipakai, sudah kawaii); grid nengok head9Axis + pengisi jidat (v0.13.48); kedip diperlambat anti-glitch (v0.13.49); transisi ekspresi smooth crossfade 0,35 dtk anti-glitch (v0.13.50); anti glitch tutup-buka-tutup mata senang (v0.13.51); v0.13.52 clone anti-loncat Queen 28 Des 2026: amplitudo kiri-kanan badan/kepala dikurangi jauh, tangan/lengan tanpa swing kiri-kanan hanya ikut napas, transisi ekspresi interpolasi mulus (drive scenario), part/desain/pupil identik v0.13.51",
+ "version": "0.13.52",
+ "canvasWidth": 832,
+ "canvasHeight": 1248,
+ "headPivot": [
+  414,
+  262
+ ],
+ "neckPivot": [
+  414,
+  275
+ ],
+ "eyeLCenter": [
+  439,
+  208
+ ],
+ "eyeRCenter": [
+  390,
+  208
+ ],
+ "mouthCenter": [
+  414,
+  246
+ ],
+ "bust": {
+  "left": [
+   450,
+   390
+  ],
+  "right": [
+   378,
+   390
+  ],
+  "radius": [
+   42,
+   46
+  ],
+  "amount": 0.95
+ },
+ "parts": [
+  {
+   "id": "back_hair",
+   "name": "Rambut Belakang",
+   "group": "hair",
+   "zIndex": 0,
+   "pivot": [
+    414,
+    150
+   ],
+   "meshCols": 24,
+   "meshRows": 36,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/back_hair.png",
+   "bounds": {
+    "x": 200,
+    "y": 114,
+    "w": 427,
+    "h": 548
+   },
+   "visible": true,
+   "opacity": 1,
+   "physicsScale": 1.1
+  },
+  {
+   "id": "jacket_torso_back",
+   "name": "Jacket Back",
+   "group": "body",
+   "zIndex": 1,
+   "pivot": [
+    414,
+    300
+   ],
+   "meshCols": 20,
+   "meshRows": 24,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/jacket_back.png",
+   "bounds": {
+    "x": 326,
+    "y": 250,
+    "w": 177,
+    "h": 256
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "skirt_back",
+   "name": "Skirt Back",
+   "group": "body",
+   "zIndex": 2,
+   "pivot": [
+    414,
+    515
+   ],
+   "meshCols": 24,
+   "meshRows": 16,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/skirt_back.png",
+   "bounds": {
+    "x": 248,
+    "y": 500,
+    "w": 335,
+    "h": 208
+   },
+   "visible": true,
+   "opacity": 1,
+   "physicsScale": 0.9
+  },
+  {
+   "id": "body_inner",
+   "name": "Base Body",
+   "group": "body",
+   "zIndex": 3,
+   "pivot": [
+    414,
+    360
+   ],
+   "meshCols": 20,
+   "meshRows": 44,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/body_inner.png",
+   "bounds": {
+    "x": 303,
+    "y": 241,
+    "w": 222,
+    "h": 979
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "arm_R",
+   "name": "Tangan Kanan",
+   "group": "body",
+   "zIndex": 4,
+   "pivot": [
+    335,
+    303
+   ],
+   "meshCols": 12,
+   "meshRows": 28,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/arm_R.png",
+   "bounds": {
+    "x": 219,
+    "y": 289,
+    "w": 139,
+    "h": 364
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "arm_L",
+   "name": "Tangan Kiri",
+   "group": "body",
+   "zIndex": 5,
+   "pivot": [
+    495,
+    303
+   ],
+   "meshCols": 12,
+   "meshRows": 28,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/arm_L.png",
+   "bounds": {
+    "x": 471,
+    "y": 289,
+    "w": 139,
+    "h": 363
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "skirt_pleated",
+   "name": "Skirt Front",
+   "group": "body",
+   "zIndex": 6,
+   "pivot": [
+    414,
+    515
+   ],
+   "meshCols": 28,
+   "meshRows": 18,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/skirt_front.png",
+   "bounds": {
+    "x": 251,
+    "y": 502,
+    "w": 327,
+    "h": 181
+   },
+   "visible": true,
+   "opacity": 1,
+   "physicsScale": 0.95
+  },
+  {
+   "id": "bodice_corset",
+   "name": "Atasan Corset",
+   "group": "body",
+   "zIndex": 7,
+   "pivot": [
+    414,
+    392
+   ],
+   "meshCols": 20,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/corset.png",
+   "bounds": {
+    "x": 326,
+    "y": 339,
+    "w": 177,
+    "h": 132
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "ear_R",
+   "name": "Kuping Kanan",
+   "group": "head",
+   "zIndex": 8,
+   "pivot": [
+    370,
+    216
+   ],
+   "meshCols": 12,
+   "meshRows": 16,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/ear_R.png",
+   "bounds": {
+    "x": 357.25,
+    "y": 199.81,
+    "w": 25.5,
+    "h": 32.36
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "ear_L",
+   "name": "Kuping Kiri",
+   "group": "head",
+   "zIndex": 9,
+   "pivot": [
+    458,
+    216
+   ],
+   "meshCols": 12,
+   "meshRows": 16,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/ear_L.png",
+   "bounds": {
+    "x": 445.25,
+    "y": 199.8,
+    "w": 25.5,
+    "h": 32.41
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "face_base",
+   "name": "Muka Polos (Base Wajah)",
+   "group": "head",
+   "zIndex": 10,
+   "pivot": [
+    414,
+    262
+   ],
+   "meshCols": 28,
+   "meshRows": 28,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/face_base.png",
+   "bounds": {
+    "x": 361.43,
+    "y": 130.0,
+    "w": 105.14,
+    "h": 138
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "nose",
+   "name": "Hidung",
+   "group": "face",
+   "zIndex": 11,
+   "pivot": [
+    414,
+    228
+   ],
+   "meshCols": 10,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/nose.png",
+   "bounds": {
+    "x": 396.0,
+    "y": 207.86,
+    "w": 36,
+    "h": 40.27
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_sclera",
+   "name": "Putih Mata Kanan",
+   "group": "face",
+   "zIndex": 12,
+   "pivot": [
+    390,
+    209
+   ],
+   "meshCols": 16,
+   "meshRows": 12,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_R_sclera.png",
+   "bounds": {
+    "x": 376.82,
+    "y": 199.6,
+    "w": 26.35,
+    "h": 18.8
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_L_sclera",
+   "name": "Putih Mata Kiri",
+   "group": "face",
+   "zIndex": 13,
+   "pivot": [
+    439,
+    209
+   ],
+   "meshCols": 16,
+   "meshRows": 12,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_L_sclera.png",
+   "bounds": {
+    "x": 425.82,
+    "y": 199.57,
+    "w": 26.35,
+    "h": 18.85
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_R_iris",
+   "name": "Pupil Kanan",
+   "group": "face",
+   "zIndex": 14,
+   "pivot": [
+    393,
+    212
+   ],
+   "meshCols": 12,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_R_iris.png",
+   "bounds": {
+    "x": 385.54,
+    "y": 204.07,
+    "w": 14.03,
+    "h": 14.96
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_L_iris",
+   "name": "Pupil Kiri",
+   "group": "face",
+   "zIndex": 15,
+   "pivot": [
+    436,
+    212
+   ],
+   "meshCols": 12,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_L_iris.png",
+   "bounds": {
+    "x": 429.44,
+    "y": 204.07,
+    "w": 14.03,
+    "h": 14.96
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_R_lashes_upper",
+   "name": "Lubang Mata + Bulu Mata Kanan",
+   "group": "face",
+   "zIndex": 16,
+   "pivot": [
+    390,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_R_lashes_upper.png",
+   "bounds": {
+    "x": 371.85,
+    "y": 194.34,
+    "w": 36.3,
+    "h": 29.32
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_L_lashes_upper",
+   "name": "Lubang Mata + Bulu Mata Kiri",
+   "group": "face",
+   "zIndex": 17,
+   "pivot": [
+    439,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_L_lashes_upper.png",
+   "bounds": {
+    "x": 420.85,
+    "y": 194.34,
+    "w": 36.3,
+    "h": 29.32
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_R_closed",
+   "name": "Kelopak Kedip Kanan",
+   "group": "face",
+   "zIndex": 18,
+   "pivot": [
+    390,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_R_closed.png",
+   "bounds": {
+    "x": 371.85,
+    "y": 194.34,
+    "w": 36.3,
+    "h": 29.32
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_L_closed",
+   "name": "Kelopak Kedip Kiri",
+   "group": "face",
+   "zIndex": 18,
+   "pivot": [
+    439,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_L_closed.png",
+   "bounds": {
+    "x": 420.85,
+    "y": 194.34,
+    "w": 36.3,
+    "h": 29.32
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_R_closed_happy",
+   "name": "Mata Senang Kanan",
+   "group": "face",
+   "zIndex": 19,
+   "pivot": [
+    390,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_R_closed_happy.png",
+   "bounds": {
+    "x": 371.85,
+    "y": 194.34,
+    "w": 36.3,
+    "h": 29.32
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_L_closed_happy",
+   "name": "Mata Senang Kiri",
+   "group": "face",
+   "zIndex": 19,
+   "pivot": [
+    439,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_L_closed_happy.png",
+   "bounds": {
+    "x": 420.85,
+    "y": 194.34,
+    "w": 36.3,
+    "h": 29.32
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "mouth_closed",
+   "name": "Mulut Diam",
+   "group": "face",
+   "zIndex": 20,
+   "pivot": [
+    414,
+    246
+   ],
+   "meshCols": 14,
+   "meshRows": 8,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_closed.png",
+   "bounds": {
+    "x": 400.4,
+    "y": 238.65,
+    "w": 27.2,
+    "h": 14.71
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_a",
+   "name": "Mulut A",
+   "group": "face",
+   "zIndex": 21,
+   "pivot": [
+    414,
+    248
+   ],
+   "meshCols": 14,
+   "meshRows": 12,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_a.png",
+   "bounds": {
+    "x": 396.15,
+    "y": 233.41,
+    "w": 35.7,
+    "h": 29.19
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_i",
+   "name": "Mulut I",
+   "group": "face",
+   "zIndex": 22,
+   "pivot": [
+    414,
+    248
+   ],
+   "meshCols": 14,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_i.png",
+   "bounds": {
+    "x": 396.95,
+    "y": 237.27,
+    "w": 34.1,
+    "h": 21.46
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_u",
+   "name": "Mulut U",
+   "group": "face",
+   "zIndex": 23,
+   "pivot": [
+    414,
+    248
+   ],
+   "meshCols": 12,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_u.png",
+   "bounds": {
+    "x": 398.7,
+    "y": 235.07,
+    "w": 30.6,
+    "h": 25.86
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_e",
+   "name": "Mulut E",
+   "group": "face",
+   "zIndex": 24,
+   "pivot": [
+    414,
+    248
+   ],
+   "meshCols": 14,
+   "meshRows": 12,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_e.png",
+   "bounds": {
+    "x": 396.95,
+    "y": 235.41,
+    "w": 34.1,
+    "h": 25.17
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_o",
+   "name": "Mulut O",
+   "group": "face",
+   "zIndex": 25,
+   "pivot": [
+    414,
+    248
+   ],
+   "meshCols": 12,
+   "meshRows": 12,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_o.png",
+   "bounds": {
+    "x": 398.44,
+    "y": 232.79,
+    "w": 31.11,
+    "h": 30.42
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "brow_R",
+   "name": "Alis Kanan",
+   "group": "face",
+   "zIndex": 26,
+   "pivot": [
+    390,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_R.png",
+   "bounds": {
+    "x": 374.7,
+    "y": 188.84,
+    "w": 30.6,
+    "h": 6.33
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "mouth_smile_open",
+   "name": "Mulut Senyum Terbuka",
+   "group": "face",
+   "zIndex": 26,
+   "pivot": [
+    414,
+    248
+   ],
+   "meshCols": 14,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_smile_open.png",
+   "bounds": {
+    "x": 396.95,
+    "y": 236.56,
+    "w": 34.1,
+    "h": 22.89
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "brow_L",
+   "name": "Alis Kiri",
+   "group": "face",
+   "zIndex": 27,
+   "pivot": [
+    439,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_L.png",
+   "bounds": {
+    "x": 423.7,
+    "y": 188.84,
+    "w": 30.6,
+    "h": 6.33
+   },
+   "visible": true,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "mouth_smile_closed",
+   "name": "Mulut Senyum Tertutup",
+   "group": "face",
+   "zIndex": 27,
+   "pivot": [
+    414,
+    248
+   ],
+   "meshCols": 14,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_smile_closed.png",
+   "bounds": {
+    "x": 396.95,
+    "y": 237.16,
+    "w": 34.1,
+    "h": 21.69
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "jacket_torso",
+   "name": "Jacket Front",
+   "group": "body",
+   "zIndex": 28,
+   "pivot": [
+    414,
+    300
+   ],
+   "meshCols": 24,
+   "meshRows": 28,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/jacket_front.png",
+   "bounds": {
+    "x": 302,
+    "y": 250,
+    "w": 226,
+    "h": 286
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "hair_side_R",
+   "name": "Rambut Samping Kanan",
+   "group": "hair",
+   "zIndex": 29,
+   "pivot": [
+    414,
+    150
+   ],
+   "meshCols": 16,
+   "meshRows": 36,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/hair_side_R.png",
+   "bounds": {
+    "x": 287.75,
+    "y": 114,
+    "w": 128.0,
+    "h": 355
+   },
+   "visible": true,
+   "opacity": 1,
+   "physicsScale": 1.15
+  },
+  {
+   "id": "hair_side_L",
+   "name": "Rambut Samping Kiri",
+   "group": "hair",
+   "zIndex": 30,
+   "pivot": [
+    414,
+    150
+   ],
+   "meshCols": 16,
+   "meshRows": 36,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/hair_side_L.png",
+   "bounds": {
+    "x": 411.25,
+    "y": 114,
+    "w": 128.0,
+    "h": 355
+   },
+   "visible": true,
+   "opacity": 1,
+   "physicsScale": 1.15
+  },
+  {
+   "id": "hair_forehead_fill_R",
+   "name": "Pengisi Jidat Kanan",
+   "group": "hair",
+   "zIndex": 30,
+   "pivot": [
+    414,
+    140
+   ],
+   "meshCols": 12,
+   "meshRows": 16,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/hair_forehead_fill_R.png",
+   "bounds": {
+    "x": 334,
+    "y": 106,
+    "w": 64,
+    "h": 112
+   },
+   "visible": true,
+   "opacity": 1,
+   "physicsScale": 1.05,
+   "angleOpacity": {
+    "x": {
+     "minOpacity": 0,
+     "maxOpacity": 1,
+     "fadeInStart": 10,
+     "fadeInEnd": 20
+    }
+   }
+  },
+  {
+   "id": "hair_forehead_fill_L",
+   "name": "Pengisi Jidat Kiri",
+   "group": "hair",
+   "zIndex": 30,
+   "pivot": [
+    414,
+    140
+   ],
+   "meshCols": 12,
+   "meshRows": 16,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/hair_forehead_fill_L.png",
+   "bounds": {
+    "x": 430,
+    "y": 106,
+    "w": 64,
+    "h": 112
+   },
+   "visible": true,
+   "opacity": 1,
+   "physicsScale": 1.05,
+   "angleOpacity": {
+    "x": {
+     "minOpacity": 0,
+     "maxOpacity": 1,
+     "fadeOutStart": -20,
+     "fadeOutEnd": -10
+    }
+   }
+  },
+  {
+   "id": "cat_ear_R",
+   "name": "Kuping Lynx Kanan",
+   "group": "accessory",
+   "zIndex": 31,
+   "pivot": [
+    358,
+    166
+   ],
+   "meshCols": 12,
+   "meshRows": 16,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/ear_lynx_R.png",
+   "bounds": {
+    "x": 325.52,
+    "y": 75.2,
+    "w": 64.96,
+    "h": 100.8
+   },
+   "visible": true,
+   "opacity": 1,
+   "zShiftByAngleX": {
+    "neg": 0,
+    "pos": -4,
+    "threshold": 12
+   }
+  },
+  {
+   "id": "cat_ear_L",
+   "name": "Kuping Lynx Kiri",
+   "group": "accessory",
+   "zIndex": 32,
+   "pivot": [
+    471,
+    166
+   ],
+   "meshCols": 12,
+   "meshRows": 16,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/ear_lynx_L.png",
+   "bounds": {
+    "x": 439.58,
+    "y": 75.2,
+    "w": 63.84,
+    "h": 100.8
+   },
+   "visible": true,
+   "opacity": 1,
+   "zShiftByAngleX": {
+    "neg": -4,
+    "pos": 0,
+    "threshold": 12
+   }
+  },
+  {
+   "id": "hair_bangs",
+   "name": "Rambut Depan (Poni)",
+   "group": "hair",
+   "zIndex": 33,
+   "pivot": [
+    414,
+    125
+   ],
+   "meshCols": 24,
+   "meshRows": 36,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/hair_bangs.png",
+   "bounds": {
+    "x": 326,
+    "y": 89,
+    "w": 175,
+    "h": 320
+   },
+   "visible": true,
+   "opacity": 1,
+   "physicsScale": 1.0
+  },
+  {
+   "id": "neck_shadow",
+   "name": "Neck Shadow",
+   "group": "body",
+   "zIndex": 3.5,
+   "pivot": [
+    414,
+    275
+   ],
+   "meshCols": 12,
+   "meshRows": 12,
+   "clipBy": "body_inner",
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/neck_shadow.png",
+   "bounds": {
+    "x": 386,
+    "y": 250,
+    "w": 56,
+    "h": 64
+   },
+   "visible": true,
+   "opacity": 1
+  },
+  {
+   "id": "brow_R_happy",
+   "name": "Alis Kanan Senyum",
+   "group": "face",
+   "zIndex": 26,
+   "pivot": [
+    390,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_R_happy.png",
+   "bounds": {
+    "x": 374.7,
+    "y": 188.84,
+    "w": 30.6,
+    "h": 6.33
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "brow_L_happy",
+   "name": "Alis Kiri Senyum",
+   "group": "face",
+   "zIndex": 27,
+   "pivot": [
+    439,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_L_happy.png",
+   "bounds": {
+    "x": 423.7,
+    "y": 188.84,
+    "w": 30.6,
+    "h": 6.33
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "blush_R",
+   "name": "Blush Pipi R",
+   "group": "face",
+   "zIndex": 11.5,
+   "pivot": [
+    393,
+    226
+   ],
+   "meshCols": 12,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/blush_R.png",
+   "bounds": {
+    "x": 375,
+    "y": 218,
+    "w": 36,
+    "h": 16
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "blush_L",
+   "name": "Blush Pipi L",
+   "group": "face",
+   "zIndex": 11.5,
+   "pivot": [
+    435,
+    226
+   ],
+   "meshCols": 12,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/blush_L.png",
+   "bounds": {
+    "x": 417,
+    "y": 218,
+    "w": 36,
+    "h": 16
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "brow_R_sad",
+   "name": "Alis Kanan Sedih",
+   "group": "face",
+   "zIndex": 26,
+   "pivot": [
+    390,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_R_sad.png",
+   "bounds": {
+    "x": 371.7,
+    "y": 183.69,
+    "w": 36.6,
+    "h": 16.62
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "brow_L_sad",
+   "name": "Alis Kiri Sedih",
+   "group": "face",
+   "zIndex": 27,
+   "pivot": [
+    439,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_L_sad.png",
+   "bounds": {
+    "x": 420.7,
+    "y": 183.65,
+    "w": 36.6,
+    "h": 16.7
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "brow_R_angry",
+   "name": "Alis Kanan Marah",
+   "group": "face",
+   "zIndex": 26,
+   "pivot": [
+    390,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_R_angry.png",
+   "bounds": {
+    "x": 371.7,
+    "y": 182.77,
+    "w": 36.6,
+    "h": 18.46
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "brow_L_angry",
+   "name": "Alis Kiri Marah",
+   "group": "face",
+   "zIndex": 27,
+   "pivot": [
+    439,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_L_angry.png",
+   "bounds": {
+    "x": 420.7,
+    "y": 182.77,
+    "w": 36.6,
+    "h": 18.46
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "brow_R_senang",
+   "name": "Alis Kanan Senang Baru",
+   "group": "face",
+   "zIndex": 26,
+   "pivot": [
+    390,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_R_senang.png",
+   "bounds": {
+    "x": 371.7,
+    "y": 184.61,
+    "w": 36.6,
+    "h": 14.78
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "brow_L_senang",
+   "name": "Alis Kiri Senang Baru",
+   "group": "face",
+   "zIndex": 27,
+   "pivot": [
+    439,
+    192
+   ],
+   "meshCols": 16,
+   "meshRows": 6,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/brow_L_senang.png",
+   "bounds": {
+    "x": 420.7,
+    "y": 184.61,
+    "w": 36.6,
+    "h": 14.78
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "mouth_sad",
+   "name": "Mulut Sedih",
+   "group": "face",
+   "zIndex": 28.5,
+   "pivot": [
+    414,
+    246
+   ],
+   "meshCols": 14,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_sad.png",
+   "bounds": {
+    "x": 395.0,
+    "y": 232.51,
+    "w": 38.0,
+    "h": 26.97
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_surprised",
+   "name": "Mulut Kaget",
+   "group": "face",
+   "zIndex": 28.5,
+   "pivot": [
+    414,
+    246
+   ],
+   "meshCols": 14,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_surprised.png",
+   "bounds": {
+    "x": 396.0,
+    "y": 228.04,
+    "w": 36.0,
+    "h": 35.92
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_smile_wide_open",
+   "name": "Senyum Lebar Terbuka",
+   "group": "face",
+   "zIndex": 28.5,
+   "pivot": [
+    414,
+    246
+   ],
+   "meshCols": 14,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_smile_wide_open.png",
+   "bounds": {
+    "x": 393.0,
+    "y": 227.94,
+    "w": 42.0,
+    "h": 36.12
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "mouth_smile_wide_closed",
+   "name": "Senyum Lebar Tertutup",
+   "group": "face",
+   "zIndex": 28.5,
+   "pivot": [
+    414,
+    246
+   ],
+   "meshCols": 14,
+   "meshRows": 10,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/mouth_smile_wide_closed.png",
+   "bounds": {
+    "x": 393.0,
+    "y": 231.42,
+    "w": 42.0,
+    "h": 29.16
+   },
+   "visible": false,
+   "opacity": 1
+  },
+  {
+   "id": "eye_R_sad",
+   "name": "Mata Kanan Sedih",
+   "group": "face",
+   "zIndex": 19.5,
+   "pivot": [
+    390,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_R_sad.png",
+   "bounds": {
+    "x": 368.85,
+    "y": 190.76,
+    "w": 42.3,
+    "h": 36.47
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_L_sad",
+   "name": "Mata Kiri Sedih",
+   "group": "face",
+   "zIndex": 19.5,
+   "pivot": [
+    439,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_L_sad.png",
+   "bounds": {
+    "x": 417.85,
+    "y": 190.76,
+    "w": 42.3,
+    "h": 36.47
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_R_surprised",
+   "name": "Mata Kanan Kaget",
+   "group": "face",
+   "zIndex": 19.5,
+   "pivot": [
+    390,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_R_surprised.png",
+   "bounds": {
+    "x": 368.85,
+    "y": 190.82,
+    "w": 42.3,
+    "h": 36.35
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_L_surprised",
+   "name": "Mata Kiri Kaget",
+   "group": "face",
+   "zIndex": 19.5,
+   "pivot": [
+    439,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_L_surprised.png",
+   "bounds": {
+    "x": 417.85,
+    "y": 190.82,
+    "w": 42.3,
+    "h": 36.35
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_R_closed_happy2",
+   "name": "Mata Kanan Tertutup Senang Variasi",
+   "group": "face",
+   "zIndex": 19.5,
+   "pivot": [
+    390,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_R_closed_happy2.png",
+   "bounds": {
+    "x": 368.85,
+    "y": 190.8,
+    "w": 42.3,
+    "h": 36.4
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  },
+  {
+   "id": "eye_L_closed_happy2",
+   "name": "Mata Kiri Tertutup Senang Variasi",
+   "group": "face",
+   "zIndex": 19.5,
+   "pivot": [
+    439,
+    209
+   ],
+   "meshCols": 18,
+   "meshRows": 14,
+   "src": "./characters/lillynx-reset-enhance-smooth/parts/eye_L_closed_happy2.png",
+   "bounds": {
+    "x": 417.85,
+    "y": 190.82,
+    "w": 42.3,
+    "h": 36.35
+   },
+   "visible": false,
+   "opacity": 1,
+   "overBangs": false
+  }
+ ],
+ "faceTurn": {
+  "chinHeight": 1.1
+ },
+ "head9Axis": {
+  "version": 1,
+  "parallaxScale": 0.85,
+  "parts": {
+   "hair_bangs": {
+    "left": {
+     "dx": [
+      -15,
+      -10,
+      -1,
+      13,
+      -11.25,
+      -7.5,
+      -0.75,
+      9.75,
+      -5.25,
+      -3.5,
+      -0.35,
+      4.55,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "right": {
+     "dx": [
+      -13,
+      1,
+      10,
+      15,
+      -9.75,
+      0.75,
+      7.5,
+      11.25,
+      -4.55,
+      0.35,
+      3.5,
+      5.25,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      3,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "hair_side_R": {
+    "left": {
+     "dx": [
+      -16,
+      -12,
+      -7,
+      -2,
+      -12.0,
+      -9.0,
+      -5.25,
+      -1.5,
+      -5.6,
+      -4.2,
+      -2.45,
+      -0.7,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "right": {
+     "dx": [
+      -2,
+      4,
+      10,
+      16,
+      -1.5,
+      3.0,
+      7.5,
+      12.0,
+      -0.7,
+      1.4,
+      3.5,
+      5.6,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "hair_side_L": {
+    "left": {
+     "dx": [
+      -16,
+      -10,
+      -4,
+      2,
+      -12.0,
+      -7.5,
+      -3.0,
+      1.5,
+      -5.6,
+      -3.5,
+      -1.4,
+      0.7,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "right": {
+     "dx": [
+      2,
+      7,
+      12,
+      16,
+      1.5,
+      5.25,
+      9.0,
+      12.0,
+      0.7,
+      2.45,
+      4.2,
+      5.6,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "back_hair": {
+    "left": {
+     "dx": [
+      -10,
+      -5,
+      2,
+      8,
+      -7.5,
+      -3.75,
+      1.5,
+      6.0,
+      -3.5,
+      -1.75,
+      0.7,
+      2.8,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "right": {
+     "dx": [
+      -8,
+      -2,
+      5,
+      10,
+      -6.0,
+      -1.5,
+      3.75,
+      7.5,
+      -2.8,
+      -0.7,
+      1.75,
+      3.5,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "hair_forehead_fill_R": {
+    "left": {
+     "dx": [
+      -10,
+      -7,
+      -3,
+      0,
+      -7.5,
+      -5.25,
+      -2.25,
+      0.0,
+      -3.5,
+      -2.45,
+      -1.05,
+      0.0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "right": {
+     "dx": [
+      1,
+      5,
+      9,
+      12,
+      0.75,
+      3.75,
+      6.75,
+      9.0,
+      0.35,
+      1.75,
+      3.15,
+      4.2,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "hair_forehead_fill_L": {
+    "left": {
+     "dx": [
+      -12,
+      -9,
+      -5,
+      -1,
+      -9.0,
+      -6.75,
+      -3.75,
+      -0.75,
+      -4.2,
+      -3.15,
+      -1.75,
+      -0.35,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "right": {
+     "dx": [
+      0,
+      3,
+      7,
+      10,
+      -0.0,
+      2.25,
+      5.25,
+      7.5,
+      -0.0,
+      1.05,
+      2.45,
+      3.5,
+      0,
+      0,
+      0,
+      0
+     ],
+     "dy": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    }
+   }
+  }
+ }
+}
